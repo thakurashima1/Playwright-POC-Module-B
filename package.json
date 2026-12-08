@@ -1,0 +1,25 @@
+{
+  "name": "playwright-poc-module-b",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thakurashima1/Playwright-POC-Module-B.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/thakurashima1/Playwright-POC-Module-B/issues"
+  },
+  "homepage": "https://github.com/thakurashima1/Playwright-POC-Module-B#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
